@@ -1,0 +1,1 @@
+Welcome to the IF6200-ECONOM-A-DE-LA-COMPUTACI-NN wiki!
