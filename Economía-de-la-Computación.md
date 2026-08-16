@@ -124,7 +124,7 @@ ECONOMÍA (ciencia)
 
 *Instrucciones: selecciona la alternativa correcta (a, b, c o d) para cada pregunta.*
 
-**1.** ¿Por qué se considera a la Economía una ciencia?
+1.** ¿Por qué se considera a la Economía una ciencia?
 a) Porque estudia el dinero
 b) Porque utiliza el método científico en su búsqueda de explicaciones
 c) Porque predice el futuro con exactitud
