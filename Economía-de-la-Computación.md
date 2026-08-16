@@ -124,185 +124,185 @@ ECONOMÍA (ciencia)
 
 *Instrucciones: selecciona la alternativa correcta (a, b, c o d) para cada pregunta.*
 
-1.** ¿Por qué se considera a la Economía una ciencia?
-a) Porque estudia el dinero
-b) Porque utiliza el método científico en su búsqueda de explicaciones
-c) Porque predice el futuro con exactitud
-d) Porque depende del gobierno
+**1.** ¿Por qué se considera a la Economía una ciencia?
+- a) Porque estudia el dinero
+- b) Porque utiliza el método científico en su búsqueda de explicaciones
+- c) Porque predice el futuro con exactitud
+- d) Porque depende del gobierno
 
 **2.** ¿Cuál es el primer paso del método científico en economía?
-a) Formular teorías
-b) Contrastar empíricamente
-c) Observar la realidad y plantear preguntas y problemas
-d) Aplicar políticas públicas
+- a) Formular teorías
+- b) Contrastar empíricamente
+- c) Observar la realidad y plantear preguntas y problemas
+- d) Aplicar políticas públicas
 
 **3.** ¿Qué rama de la economía se encarga de la formulación de teorías y modelos?
-a) La econometría
-b) El análisis económico
-c) La economía normativa
-d) La macroeconomía
+- a) La econometría
+- b) El análisis económico
+- c) La economía normativa
+- d) La macroeconomía
 
 **4.** ¿Qué disciplina se dedica a la contrastación empírica de teorías y modelos con datos económicos?
-a) El análisis económico
-b) La econometría
-c) La economía positiva
-d) La economía mixta
+- a) El análisis económico
+- b) La econometría
+- c) La economía positiva
+- d) La economía mixta
 
 **5.** La Economía Positiva se caracteriza por:
-a) Determinar cómo debe ser la realidad
-b) Estudiar la realidad tal cual es
-c) Establecer objetivos que deben perseguirse
-d) Ser subjetiva
+- a) Determinar cómo debe ser la realidad
+- b) Estudiar la realidad tal cual es
+- c) Establecer objetivos que deben perseguirse
+- d) Ser subjetiva
 
 **6.** La Economía Normativa se enfoca en:
-a) Datos históricos exclusivamente
-b) Cómo debe ser la realidad y qué objetivos deben perseguirse
-c) La contrastación empírica
-d) El estudio de mercados abiertos
+- a) Datos históricos exclusivamente
+- b) Cómo debe ser la realidad y qué objetivos deben perseguirse
+- c) La contrastación empírica
+- d) El estudio de mercados abiertos
 
 **7.** ¿Qué son los recursos en el contexto del problema económico?
-a) Solo el dinero disponible
-b) Los medios de que disponen individuos o la sociedad para conseguir sus objetivos
-c) Únicamente los recursos naturales
-d) Los impuestos recaudados por el Estado
+- a) Solo el dinero disponible
+- b) Los medios de que disponen individuos o la sociedad para conseguir sus objetivos
+- c) Únicamente los recursos naturales
+- d) Los impuestos recaudados por el Estado
 
 **8.** Un recurso se considera escaso cuando:
-a) Es abundante y accesible
-b) Es insuficiente para colmar todos los deseos y necesidades de las personas
-c) Solo lo poseen las empresas
-d) No tiene valor económico
+- a) Es abundante y accesible
+- b) Es insuficiente para colmar todos los deseos y necesidades de las personas
+- c) Solo lo poseen las empresas
+- d) No tiene valor económico
 
 **9.** La escasez de recursos obliga a:
-a) Ignorar las necesidades
-b) Elegir entre usos u opciones alternativas de los recursos
-c) Aumentar la producción infinitamente
-d) Eliminar el problema económico
+- a) Ignorar las necesidades
+- b) Elegir entre usos u opciones alternativas de los recursos
+- c) Aumentar la producción infinitamente
+- d) Eliminar el problema económico
 
 **10.** El Modelo de la Curva de Transformación representa:
-a) La relación entre oferta y demanda
-b) La máxima cantidad de un bien X que se puede obtener con una determinada cantidad del bien Y
-c) El flujo circular del dinero
-d) La balanza de pagos
+- a) La relación entre oferta y demanda
+- b) La máxima cantidad de un bien X que se puede obtener con una determinada cantidad del bien Y
+- c) El flujo circular del dinero
+- d) La balanza de pagos
 
 **11.** ¿Qué representan los puntos ubicados sobre la Curva de Transformación?
-a) Ineficiencia productiva
-b) Producción eficiente
-c) Déficit comercial
-d) Desempleo
+- a) Ineficiencia productiva
+- b) Producción eficiente
+- c) Déficit comercial
+- d) Desempleo
 
 **12.** La Curva de Transformación puede tener forma:
-a) Únicamente lineal
-b) Cóncava o convexa
-c) Siempre circular
-d) Solo horizontal
+- a) Únicamente lineal
+- b) Cóncava o convexa
+- c) Siempre circular
+- d) Solo horizontal
 
 **13.** Otra manera de representar las curvas de transformación es a través de:
-a) La curva de Lorenz
-b) La caja de Edgeworth
-c) La curva de Phillips
-d) La curva de Laffer
+- a) La curva de Lorenz
+- b) La caja de Edgeworth
+- c) La curva de Phillips
+- d) La curva de Laffer
 
 **14.** Un Modelo Económico se define como:
-a) Una copia exacta de la realidad económica
-b) Una representación simplificada de la relación entre distintas variables económicas
-c) Una ley aprobada por el Congreso
-d) Un informe financiero de una empresa
+- a) Una copia exacta de la realidad económica
+- b) Una representación simplificada de la relación entre distintas variables económicas
+- c) Una ley aprobada por el Congreso
+- d) Un informe financiero de una empresa
 
 **15.** ¿En qué se basan los modelos económicos?
-a) En certezas absolutas
-b) En supuestos simplificadores respecto a las variables
-c) En datos aleatorios
-d) En decisiones judiciales
+- a) En certezas absolutas
+- b) En supuestos simplificadores respecto a las variables
+- c) En datos aleatorios
+- d) En decisiones judiciales
 
 **16.** Una de las principales limitaciones de los modelos económicos es que:
-a) Son siempre exactos
-b) No capturan todas las variables relevantes, por lo que sus conclusiones pueden ser erróneas
-c) No usan supuestos
-d) Solo aplican a economías cerradas
+- a) Son siempre exactos
+- b) No capturan todas las variables relevantes, por lo que sus conclusiones pueden ser erróneas
+- c) No usan supuestos
+- d) Solo aplican a economías cerradas
 
 **17.** La calidad de un modelo económico depende de:
-a) Su extensión y longitud
-b) La calidad de la selección de variables relevantes y lo apropiado de los supuestos utilizados
-c) La cantidad de gráficos que contenga
-d) El país donde se elabore
+- a) Su extensión y longitud
+- b) La calidad de la selección de variables relevantes y lo apropiado de los supuestos utilizados
+- c) La cantidad de gráficos que contenga
+- d) El país donde se elabore
 
 **18.** El Modelo del Flujo Circular de la Actividad Económica muestra:
-a) Cómo circula el dinero entre empresas y familias a través de los mercados
-b) La tasa de inflación anual
-c) El crecimiento poblacional
-d) Las tasas de interés bancarias
+- a) Cómo circula el dinero entre empresas y familias a través de los mercados
+- b) La tasa de inflación anual
+- c) El crecimiento poblacional
+- d) Las tasas de interés bancarias
 
 **19.** En el Flujo Circular, ¿qué hacen las empresas?
-a) Compran todo lo que necesitan
-b) Venden lo que producen
-c) Solo pagan impuestos
-d) Regulan los mercados
+- a) Compran todo lo que necesitan
+- b) Venden lo que producen
+- c) Solo pagan impuestos
+- d) Regulan los mercados
 
 **20.** En el Flujo Circular, la contrapartida del pago de las familias por sus compras es:
-a) Un flujo de bienes hacia el Estado
-b) Un flujo de dinero que va de las familias hacia las empresas
-c) Un flujo de recursos naturales
-d) Una reducción de la producción
+- a) Un flujo de bienes hacia el Estado
+- b) Un flujo de dinero que va de las familias hacia las empresas
+- c) Un flujo de recursos naturales
+- d) Una reducción de la producción
 
 **21.** ¿Cuántos modelos de organización económica existen según el tema?
-a) Dos
-b) Tres
-c) Cuatro
-d) Cinco
+- a) Dos
+- b) Tres
+- c) Cuatro
+- d) Cinco
 
 **22.** En el Modelo Capitalista, el mecanismo de asignación de recursos escasos es:
-a) El Estado
-b) El mercado
-c) La planificación central
-d) Las organizaciones internacionales
+- a) El Estado
+- b) El mercado
+- c) La planificación central
+- d) Las organizaciones internacionales
 
 **23.** En el Modelo Capitalista, ¿qué sirve como fuente para generar riqueza?
-a) El trabajo estatal
-b) El capital
-c) Los subsidios
-d) La deuda pública
+- a) El trabajo estatal
+- b) El capital
+- c) Los subsidios
+- d) La deuda pública
 
 **24.** En el Modelo Socialista o Planificado, la economía:
-a) Se deja completamente al mercado
-b) Se planifica o interviene para lograr determinados objetivos
-c) No tiene intervención estatal
-d) Depende solo del sector privado
+- a) Se deja completamente al mercado
+- b) Se planifica o interviene para lograr determinados objetivos
+- c) No tiene intervención estatal
+- d) Depende solo del sector privado
 
 **25.** En el Modelo Socialista, ¿a quién deben pertenecer los medios de producción?
-a) A las empresas privadas
-b) Al Estado
-c) A los hogares
-d) A organismos internacionales
+- a) A las empresas privadas
+- b) Al Estado
+- c) A los hogares
+- d) A organismos internacionales
 
 **26.** La Economía Mixta se define como:
-a) Una economía puramente capitalista
-b) Una combinación de los modelos capitalista y socialista/planificado
-c) Una economía sin mercado
-d) Un sistema exclusivamente estatal
+- a) Una economía puramente capitalista
+- b) Una combinación de los modelos capitalista y socialista/planificado
+- c) Una economía sin mercado
+- d) Un sistema exclusivamente estatal
 
 **27.** En la Economía Mixta, ¿quiénes toman la mayoría de las decisiones sobre qué, cómo y dónde producir?
-a) Solo el Estado
-b) Los agentes privados (hogares y empresas)
-c) Organismos internacionales
-d) Los sindicatos
+- a) Solo el Estado
+- b) Los agentes privados (hogares y empresas)
+- c) Organismos internacionales
+- d) Los sindicatos
 
 **28.** En la Economía Mixta, el rol del Estado incluye:
-a) Controlar toda la producción
-b) Establecer el marco jurídico, la regulación y mejorar la distribución del ingreso
-c) Eliminar el sector privado
-d) Fijar todos los precios
+- a) Controlar toda la producción
+- b) Establecer el marco jurídico, la regulación y mejorar la distribución del ingreso
+- c) Eliminar el sector privado
+- d) Fijar todos los precios
 
 **29.** En una Economía Cerrada:
-a) Existen relaciones comerciales intensas con el exterior
-b) No hay relaciones económicas con el exterior
-c) El PIB no puede medirse
-d) La balanza comercial siempre es positiva
+- a) Existen relaciones comerciales intensas con el exterior
+- b) No hay relaciones económicas con el exterior
+- c) El PIB no puede medirse
+- d) La balanza comercial siempre es positiva
 
 **30.** En una Economía Abierta, si la balanza comercial (XN) es mayor a cero (XN > 0), se dice que existe:
-a) Déficit comercial
-b) Equilibrio comercial
-c) Superávit en la balanza comercial
-d) Recesión económica
+- a) Déficit comercial
+- b) Equilibrio comercial
+- c) Superávit en la balanza comercial
+- d) Recesión económica
 
 ---
 
